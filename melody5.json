@@ -1,0 +1,25 @@
+{
+  "tempo": 82,
+  "default_waveform": "wavetable",
+  "default_volume": 0.85,
+  "default_beats": 1,
+  "default_octave": 4,
+  "notes": [
+    { "chord": "Cmaj9", "beats": 2 },
+    { "chord": "Cmaj7", "beats": 2 },
+    { "chord": "Emin", "beats": 2 },
+    { "notes": ["G", "B", "F#", "G"], "beats": 2 },
+    { "chord": "Cmaj9", "beats": 2 },
+    { "chord": "Cmaj7", "beats": 2 },
+    { "chord": "Emin", "beats": 2 },
+    { "notes": ["G", "B", "F#", "G"], "beats": 2 },
+    { "notes": ["C4", "E4", "B4"], "beats": 2 },
+    { "notes": ["G3", "C4", "E4", "G4"], "beats": 2 },
+    { "notes": ["G3", "D4", "F#4", "G4"], "beats": 2 },
+    { "notes": ["A3", "D4", "F#4", "G4"], "beats": 2 },
+    { "notes": ["A3", "C4", "F#4", "G4"], "beats": 2 },
+    { "notes": ["E3", "B4", "E4", "G4"], "beats": 2 },
+    { "notes": ["C4", "G4", "B4"], "beats": 2 },
+    { "notes": ["D4", "F#4", "G4"], "beats": 2 }
+  ]
+}

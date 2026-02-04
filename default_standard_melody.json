@@ -1,0 +1,17 @@
+{
+  "tempo": 96,
+  "default_waveform": "sine",
+  "default_volume": 0.85,
+  "default_beats": 1,
+  "default_octave": 4,
+  "notes": [
+    { "chord": "Cmaj7", "beats": 2 },
+    { "notes": ["E4", "G4", "B4"], "beats": 1, "waveform": "triangle" },
+    { "chord": "Am7", "beats": 1.5, "waveform": "sawtooth", "volume": 0.7 },
+    { "rest": true, "beats": 0.5 },
+    { "chord": "Fmaj9", "beats": 2 },
+    { "notes": ["D4", "F4", "A4", "C5"], "beats": 1, "waveform": "square", "volume": 0.6 },
+    { "chord": "G7", "beats": 1 },
+    { "chord": "Cmaj9", "beats": 2, "waveform": "sine", "volume": 0.9 }
+  ]
+}

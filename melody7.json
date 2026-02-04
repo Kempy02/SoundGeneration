@@ -1,0 +1,17 @@
+{
+  "tempo": 158,
+  "default_waveform": "wavetable",
+  "default_volume": 0.85,
+  "default_beats": 1,
+  "default_octave": 4,
+  "notes": [
+    { "notes": ["C3", "F#3", "G3"], "beats": 6 },
+    { "notes": ["C3", "E3", "G3"], "beats": 2 },
+    { "notes": ["C3", "F#3", "G3"], "beats": 6 },
+    { "notes": ["C3", "E3", "G3"], "beats": 2 },
+    { "notes": ["G2", "B2", "F#3"], "beats": 6 },
+    { "notes": ["G2", "B2", "E3"], "beats": 2 },
+    { "notes": ["G2", "B2", "F#3"], "beats": 6 },
+    { "notes": ["G2", "B2", "E3"], "beats": 2 }
+  ]
+}

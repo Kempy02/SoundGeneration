@@ -1,0 +1,28 @@
+{
+  "tempo": 120,
+  "default_waveform": "sawtooth",
+  "default_volume": 0.5,
+  "notes": [
+    {"frequencies": [259.4991581], "beats": 2},
+    {"frequencies": [269.1408608], "beats": 2},
+    {"frequencies": [279.1408015], "beats": 2},
+    {"frequencies": [289.5122903], "beats": 2},
+    {"frequencies": [300.2691324], "beats": 2},
+    {"frequencies": [311.4256453], "beats": 2},
+    {"frequencies": [322.996679], "beats": 2},
+    {"frequencies": [334.997635], "beats": 2},
+    {"frequencies": [347.444487], "beats": 2},
+    {"frequencies": [360.3538024], "beats": 2},
+    {"frequencies": [373.7427639], "beats": 2},
+    {"frequencies": [387.6291929], "beats": 2},
+    {"frequencies": [402.0315728], "beats": 2},
+    {"frequencies": [416.9690737], "beats": 2},
+    {"frequencies": [432.4615782], "beats": 2},
+    {"frequencies": [448.5297074], "beats": 2},
+    {"frequencies": [465.1948486], "beats": 2},
+    {"frequencies": [482.4791839], "beats": 2},
+    {"frequencies": [500.4057194], "beats": 2},
+    {"frequencies": [259.4991581, 387.6291929], "beats": 2},
+    {"frequencies": [259.4991581, 322.996679, 387.6291929], "beats": 4}
+  ]
+}

@@ -1,0 +1,18 @@
+# Example configuration for the wavetable builder CLI.
+amplitude0: 20.0
+desired_radius: 10.0
+period_factors: [1.0, 1.0, 1.0]
+offset_factor_x: 0.0
+mid_factor_x: 0.0
+mid_factor_y: 0.0
+min_y_positions: [0.0, 0.0]
+curve_weight: 5.0
+thickness: 1.0
+thickness_factor: 1.0
+thickness_factor2: 1.0
+export_filename: "example.wav"
+export_folder: "output"
+center_offset: 0.0
+n_curves: 2
+sample_count: 2048
+sample_rate: 44100

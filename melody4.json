@@ -1,0 +1,17 @@
+{
+  "tempo": 82,
+  "default_waveform": "sawtooth",
+  "default_volume": 0.85,
+  "default_beats": 1,
+  "default_octave": 4,
+  "notes": [
+    { "chord": "Cmaj9", "beats": 2 },
+    { "chord": "Cmaj7", "beats": 2 },
+    { "chord": "Emin", "beats": 2 },
+    { "notes": ["G", "B", "F#", "G"], "beats": 2 },
+    { "chord": "Cmaj9", "beats": 2 },
+    { "chord": "Cmaj7", "beats": 2 },
+    { "chord": "Emin", "beats": 2 },
+    { "notes": ["G", "B", "F#", "G"], "beats": 2 }
+  ]
+}

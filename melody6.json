@@ -1,0 +1,17 @@
+{
+  "tempo": 72,
+  "default_waveform": "sawtooth",
+  "default_volume": 0.85,
+  "default_beats": 1,
+  "default_octave": 3,
+  "notes": [
+    { "notes": ["C3", "E3", "B3"], "beats": 2 },
+    { "notes": ["G2", "C3", "E3", "G3"], "beats": 2 },
+    { "notes": ["G2", "D3", "E3"], "beats": 2 },
+    { "notes": ["A2", "D3", "F#3", "G3"], "beats": 2 },
+    { "notes": ["A2", "C3", "F#3", "G3"], "beats": 2 },
+    { "notes": ["E2", "B3", "E3", "G3"], "beats": 2 },
+    { "notes": ["C3", "G3", "B3"], "beats": 2 },
+    { "notes": ["D3", "F#3", "G3"], "beats": 2 }
+  ]
+}
